@@ -159,6 +159,7 @@ def page(path, title, desc, body, lds=(), robots="index, follow"):
           <li><a href="buy-a-business.html">Buy a business</a></li>
           <li><a href="nbfc-acquisition.html">Buy or sell an NBFC</a></li>
           <li><a href="listed-company-acquisition.html">Acquire a listed company</a></li>
+          <li><a href="referral-partners.html">Refer a deal (CAs, CSs, bankers)</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="how-to-sell-a-business-in-india.html">Guide: selling a business in India</a></li>
           <li><a href="ma-advisor-mumbai.html">M&amp;A advisor in Mumbai</a></li>
@@ -176,6 +177,7 @@ def page(path, title, desc, body, lds=(), robots="index, follow"):
           <li><a href="sell-manufacturing-company.html">Manufacturing</a></li>
           <li><a href="nbfc-acquisition.html">NBFCs</a></li>
           <li><a href="register-as-buyer.html">Register as a buyer</a></li>
+          <li><a href="referral-partners.html">Referral partners</a></li>
         </ul>
       </div>
       <div>
@@ -909,6 +911,64 @@ for (lp, lt, ld_, lc, lh, llead, lbody, lfaq, ldef, lopp, lsvc, lpr, lrel) in LA
                     "mainEntityOfPage": DOMAIN + "/" + lp, "image": DOMAIN + "/assets/og-image.jpg", "inLanguage": "en-IN"})
     LANDING_PAGES.append((lp, lt, ld_, landing(lp, lc, lh, llead, lbody, lfaq, ldef, lopp, lrel), lds, lpr))
 
+
+# ---------------- Referral partners page ----------------
+def referral_form():
+    prof = "".join(f"<option>{x}</option>" for x in ["Chartered Accountant", "Company Secretary", "Banker", "Wealth manager / MFD", "Lawyer", "Valuer", "Other"])
+    kind = "".join(f"<option>{x}</option>" for x in ["Client wants to sell the company / a stake", "Client wants to acquire a company", "Buy or sell an NBFC", "Acquire or sell a listed company", "Client wants to raise capital"])
+    band = "".join(f"<option>{e(x)}</option>" for x in REV_BANDS)
+    return f"""<div class="card" id="refer">
+  <h2 class="mt0" style="font-size:1.35rem">Refer a deal</h2>
+  <p>A no-names description is enough. We will not contact your client without your go-ahead.</p>
+  <form action="{FORM_ACTION}" method="POST">{form_hidden("Esya website – new referral", "referral-partners.html")}
+    <label for="r-name">Your name</label><input id="r-name" name="referrer_name" autocomplete="name" required>
+    <label for="r-email">Your email</label><input id="r-email" name="email" type="email" autocomplete="email" required>
+    <label for="r-prof">You are a</label><select id="r-prof" name="profession">{prof}</select>
+    <label for="r-firm">Firm / organisation</label><input id="r-firm" name="firm" autocomplete="organization">
+    <label for="r-kind">The opportunity</label><select id="r-kind" name="opportunity">{kind}</select>
+    <label for="r-sector">Client's sector</label><input id="r-sector" name="sector" placeholder="e.g. FMCG, pharma, IT services, NBFC">
+    <label for="r-band">Client's revenue / deal size</label><select id="r-band" name="size">{band}</select>
+    <label for="r-msg">Brief (no client name needed)</label><textarea id="r-msg" name="message" placeholder="What the client wants and by when"></textarea>
+    <button class="btn" type="submit">Send referral</button>
+    <p class="note">Or email <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+  </form>
+</div>"""
+
+REF_FAQ = [
+ ("Will Esya Capital take over my client relationship?", "No. You stay the client's advisor. We bring your client to the right buyers or investors and run the transaction process, and you remain involved throughout."),
+ ("Is there a referral fee?", "Where your professional rules and your employer's policies allow it, a referral fee is discussed case by case and agreed in writing before we engage your client. For practising chartered accountants and company secretaries, whose codes restrict sharing in a non-member's fees, we offer no fee; instead your client's tax, accounting, compliance and diligence-support work on the deal stays with you, if the client wishes."),
+ ("Will my client's information stay confidential?", "Yes. You can refer on a no-names basis. We contact your client only with your consent and sign an NDA before any confidential information is exchanged."),
+ ("What kinds of deals can I refer?", "Promoters looking to sell their company or a stake, acquirers looking for targets, NBFC and listed-company transactions, and businesses raising growth capital."),
+]
+
+referral_body = f"""
+<section class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / Referral Partners</div>
+  <h1>Referral partners: refer an M&amp;A deal to Esya Capital</h1>
+  <p class="lead">Chartered accountants, company secretaries, bankers, wealth managers and lawyers often hear first when a client wants to sell, buy or raise capital. Refer the deal to us and stay part of it.</p>
+  <div class="cta-row"><a class="btn" href="#refer">Refer a deal</a><a class="btn ghost" href="opportunities.html">Live opportunities</a></div>
+</div></section>
+<section><div class="wrap contact-grid" style="align-items:start">
+  <div class="prose">
+    <h2 class="mt0">Who we work with</h2>
+    {ul(["Chartered accountants and company secretaries", "Bankers and credit teams", "Wealth managers, family-office advisors and mutual fund distributors", "Lawyers and valuers", "Industry consultants and senior executives"])}
+    <h2>What you can refer</h2>
+    {ul(['<a href="sell-your-business.html">Promoters planning to sell</a> their company or a stake', '<a href="buy-a-business.html">Acquirers looking for a target</a>', '<a href="nbfc-acquisition.html">NBFC</a> and <a href="listed-company-acquisition.html">listed-company</a> transactions', "Businesses raising growth capital from private equity or family offices"])}
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Share a brief.</b> Use the form or email us. No client name is needed at this stage.</li>
+      <li><b>We assess fit.</b> We revert with our view on buyer or investor interest and the likely process.</li>
+      <li><b>Introduction, with your consent.</b> We meet your client together with you and sign an NDA.</li>
+      <li><b>We run the deal; you stay involved.</b> You are kept informed through to closing.</li>
+    </ol>
+    <h2>What you get</h2>
+    {ul(["Your client relationship stays yours", "A confidential, professionally run process for your client", "Where permitted, a referral fee agreed case by case, in writing, before we engage your client", "For practising CAs and CSs: no fee sharing; the client's tax, accounting, compliance and diligence-support work on the deal stays with you, if the client wishes"])}
+    <h2>Frequently asked questions</h2>{faq_html(REF_FAQ)}
+  </div>
+  <div style="position:sticky;top:90px">{referral_form()}</div>
+</div></section>
+"""
+
 PAGES = [
  ("index.html", "Esya Capital | M&A & Investment Banking Advisory, India",
   "Esya Capital advises on selling businesses, acquisitions and growth capital in India. See live sell-side mandates and buy-side requirements.", home, [ORG_LD], 1.0),
@@ -929,6 +989,9 @@ PAGES = [
 ]
 
 PAGES += LANDING_PAGES
+PAGES.append(("referral-partners.html", "Referral Partners: Refer an M&A Deal | Esya Capital",
+  "CAs, CSs, bankers and wealth managers: refer clients who want to sell, buy or raise capital. You stay involved; terms agreed case by case.",
+  referral_body, [crumbs_ld("Referral Partners", "referral-partners.html"), faq_schema(REF_FAQ)], 0.8))
 PAGES.append(("insights.html", "M&A Insights India: 1-Minute Reads | Esya Capital",
   "Short, sourced updates on Indian M&A, private equity and deal regulation for promoters, acquirers and investors.", insights_index,
   [crumbs_ld("Insights", "insights.html")], 0.8))
