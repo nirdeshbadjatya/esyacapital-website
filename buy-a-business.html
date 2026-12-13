@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/styles.css?v=1cf5ce71">
+<link rel="stylesheet" href="assets/styles.css?v=aa97c17a">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.esyacapital.com/"}, {"@type": "ListItem", "position": 2, "name": "Buy a Business", "item": "https://www.esyacapital.com/buy-a-business.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you find companies that are not publicly for sale?", "acceptedAnswer": {"@type": "Answer", "text": "Most good acquisitions are not advertised. We screen companies against your brief, approach promoters directly and confidentially, and test their interest in a sale before introducing you."}}, {"@type": "Question", "name": "Do you only work on listed or large targets?", "acceptedAnswer": {"@type": "Answer", "text": "No. We search for private companies of all sizes, as well as listed companies and RBI-registered NBFCs where control is available."}}, {"@type": "Question", "name": "Who pays your fee on a buy-side mandate?", "acceptedAnswer": {"@type": "Answer", "text": "On a buy-side mandate the acquirer engages us and pays our fee, typically a retainer plus a success fee on completion. Terms are agreed in a written mandate."}}, {"@type": "Question", "name": "Can you help with due diligence after we find a target?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We coordinate financial, tax and compliance due diligence, and help structure the transaction and negotiate definitive agreements."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Buy-side acquisition advisory", "description": "Looking to acquire a company in India? Esya Capital finds, screens and approaches targets confidentially, and runs diligence through closing.", "serviceType": "Buy-side acquisition advisory", "url": "https://www.esyacapital.com/buy-a-business.html", "provider": {"@id": "https://www.esyacapital.com/#org"}, "areaServed": {"@type": "Country", "name": "India"}}</script>
 </head>
 <body>
@@ -70,7 +70,7 @@
   <div style="position:sticky;top:90px"><div class="card" id="mandate">
   <h2 class="mt0" style="font-size:1.35rem">Share your mandate in confidence</h2>
   <p>No-names details are enough at this stage. We sign an NDA before anything confidential is exchanged.</p>
-  <form class="mandate-form" id="mf" action="mailto:nirdesh@arihantcapital.com" method="post" enctype="text/plain">
+  <form class="mandate-form" id="mf" action="https://formsubmit.co/nirdesh@arihantcapital.com" method="POST"><input type="hidden" name="_subject" value="Esya website – new mandate enquiry"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://www.esyacapital.com/thank-you.html"><input type="hidden" name="source_page" value="buy-a-business.html"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label for="mf-name">Name</label><input id="mf-name" name="name" autocomplete="name" required>
     <label for="mf-email">Your email</label><input id="mf-email" name="email" type="email" autocomplete="email" required>
     <label for="mf-company">Company</label><input id="mf-company" name="company" autocomplete="organization">
@@ -79,7 +79,7 @@
     <label for="mf-rev">Revenue / deal size</label><select id="mf-rev" name="rev"><option>Below ₹10 Cr</option><option>₹10–50 Cr</option><option>₹50–100 Cr</option><option>₹100–250 Cr</option><option>₹250–500 Cr</option><option>Above ₹500 Cr</option><option>Not applicable</option></select>
     <label for="mf-msg">Brief</label><textarea id="mf-msg" name="message" placeholder="What you want to achieve and by when"></textarea>
     <button class="btn" type="submit">Send to Esya Capital</button>
-    <p class="note">Or email <a href="mailto:nirdesh@arihantcapital.com">nirdesh@arihantcapital.com</a></p>
+    <p class="note">Goes straight to our team. Or email <a href="mailto:nirdesh@arihantcapital.com">nirdesh@arihantcapital.com</a></p>
   </form>
 </div></div>
 </div></section>
@@ -150,16 +150,11 @@
   <div><h2>Have a business to sell, or a company to buy?</h2><p>Start with a confidential conversation.</p></div>
   <a class="btn light" href="contact.html">Discuss a mandate</a>
 </div></div></section>
-<script>
-document.querySelectorAll('.mandate-form').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
-var g=function(n){var x=f.querySelector('[name='+n+']');return x?x.value:''};
-var body='Name: '+g('name')+'\nEmail: '+g('email')+'\nCompany: '+g('company')+'\nMandate: '+g('type')+'\nSector: '+g('sector')+'\nSize: '+g('rev')+'\n\n'+g('message');
-location.href='mailto:nirdesh@arihantcapital.com?subject='+encodeURIComponent('Mandate enquiry – '+g('type'))+'&body='+encodeURIComponent(body);});});
-</script>
+
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="foot-grid">
+    <div class="foot-grid foot4">
       <div>
         <div class="foot-logo"><img src="assets/esya-wordmark.png" alt="Esya Capital" width="94" height="34" loading="lazy"></div>
         <p>Esya Capital Private Limited advises promoters, corporates and investors on mergers, acquisitions and capital raising across India. An affiliate of Arihant Capital Markets Ltd.</p>
@@ -176,6 +171,17 @@ location.href='mailto:nirdesh@arihantcapital.com?subject='+encodeURIComponent('M
           <li><a href="opportunities.html">Live opportunities</a></li>
           <li><a href="about.html">About us</a></li>
           <li><a href="legal.html">Disclaimer &amp; privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sectors</h3>
+        <ul>
+          <li><a href="sell-fmcg-food-business.html">FMCG &amp; food</a></li>
+          <li><a href="sell-pharma-company.html">Pharma</a></li>
+          <li><a href="sell-it-services-company.html">IT services</a></li>
+          <li><a href="sell-manufacturing-company.html">Manufacturing</a></li>
+          <li><a href="nbfc-acquisition.html">NBFCs</a></li>
+          <li><a href="register-as-buyer.html">Register as a buyer</a></li>
         </ul>
       </div>
       <div>
