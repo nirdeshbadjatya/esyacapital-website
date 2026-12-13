@@ -139,7 +139,7 @@ def page(path, title, desc, body, lds=(), robots="index, follow"):
       <span>An affiliate of Arihant Capital Markets Ltd.</span>
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">&#9776;</button>
-    <ul class="menu" id="menu">{nav}<li><a class="btn sm" href="contact.html">Discuss a mandate</a></li></ul>
+    <ul class="menu" id="menu">{nav}<li><a class="btn sm ghost" href="referral-partners.html">Refer a deal</a></li><li><a class="btn sm" href="contact.html">Discuss a mandate</a></li></ul>
   </nav>
 </header>
 <main id="main">
