@@ -281,6 +281,35 @@ def steps_html():
 # ---------------- Pages ----------------
 # ---------------- Insights (1-minute reads; every fact links to its source) ----------------
 INSIGHTS = [
+ {"slug": "insight-rbi-draft-nbfc-acquisition-norms-2026.html", "seo": "RBI Draft NBFC Acquisition Norms 2026 | Esya Capital", "date": "2026-12-14", "date_disp": "14/12/2026",
+  "title": "RBI's draft NBFC acquisition norms: a 25% trigger and tighter fit-and-proper checks",
+  "desc": "RBI's draft 2026 amendment on NBFC shareholding or control: 25% significant holding, 60-day forwarding, one-year approval validity and ongoing checks.",
+  "body": """<p>On 10/12/2026 the Reserve Bank of India released for public comment the draft <b>RBI (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026</b>. It would amend the 2025 Directions dated 28/11/2025.</p>
+<h2>Key proposals</h2>
+<ul><li>A defined <b>"significant holding" of 25% or more</b> of paid-up equity, with convertibles counted as converted. Acquiring a significant holding or control needs RBI's prior approval.</li>
+<li>Each NBFC must adopt Board-approved fit-and-proper criteria covering integrity, source of funds and the acquirer's plans for the NBFC.</li>
+<li>The NBFC must forward the application to RBI through the PRAVAAH portal <b>within 60 days</b>; if it does not, the acquirer may apply directly.</li>
+<li>Approval is normally valid for <b>one year</b>. Holding below the threshold for more than six months needs fresh approval.</li>
+<li>Existing holders who never obtained prior approval face a one-time fit-and-proper review within six months.</li>
+<li>Unlisted NBFCs must give at least 30 days' public notice before the acquisition takes effect.</li></ul>
+<h2>What it means</h2>
+<p><i>Our view:</i> this is a draft, not yet law. If finalised as drafted, the trigger would sit at 25% rather than 26% under the 2025 Directions, so a 25–26% minority stake would also need approval. Acquirers should prepare CA-certified source-of-funds evidence and full ownership disclosures early.</p>""",
+  "sources": [("Reserve Bank of India – Draft NBFC (Acquisition of Shareholding or Control) Amendment Directions, 2026", "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5254"),
+              ("Reserve Bank of India – Press release, 10/12/2026", "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64171")]},
+ {"slug": "insight-tata-steel-apl-apollo-deal-restructured.html", "seo": "Tata Steel–APL Apollo: Deal Restructured | Esya Capital", "date": "2026-12-14", "date_disp": "14/12/2026",
+  "title": "Tata Steel–APL Apollo: what a restructured deal teaches selling promoters",
+  "desc": "Tata Steel cut its APL Apollo promoter purchase to 16.47% and dropped the business transfers, but kept the 26% open offer at ₹2,301.40 per share.",
+  "body": """<p>On 23/11/2026 Tata Steel agreed to buy 26.38% of APL Apollo Tubes from promoter entity S Gupta Holding Pvt Ltd at <b>₹2,100 per share</b> in three tranches. This triggered a mandatory open offer under SEBI's Takeover Regulations for 26% at <b>₹2,301.40 per share</b>, up to ₹16,755.66 crore. The first 9.91% was bought by block deal the same day. The package also included transferring Tata Steel's tubes and colour-coated steel businesses to APL Apollo.</p>
+<h2>What changed</h2>
+<ul><li>After stakeholder feedback, Tata Steel's board on 01/12/2026 dropped the business transfers and cut the promoter purchase to 16.47% in total; the third tranche is gone.</li>
+<li>The 26% open offer is unchanged and is scheduled to run from 15/01/2027 to 29/01/2027. Full acceptance would take Tata Steel to about 42.47%.</li>
+<li>Sanjay Gupta keeps 9.91% through S Gupta Holding with a three-year lock-in, becomes non-executive vice-chairman for three years and accepts a four-year non-compete.</li></ul>
+<p>Tata Steel's CEO said "only the structuring has changed".</p>
+<h2>What it means</h2>
+<p><i>Our view:</i> the open offer price, set under Regulations 8(1) and 8(2), is about 9.6% above the promoter's negotiated price. Promoters selling listed companies should model that gap, and keep the share sale separable from side arrangements that minority shareholders may question.</p>""",
+  "sources": [("SEBI – Public Announcement, open offer for APL Apollo Tubes Ltd, 23/11/2026", "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/APL%20Apollo%20Tubes%20Limited-PA_p.pdf"),
+              ("Business Standard – Tata Steel reworks APL Apollo deal, 01/12/2026", "https://www.business-standard.com/amp/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html"),
+              ("Business Today – Open offer to begin on 15 January, 08/12/2026", "https://www.businesstoday.in/markets/stocks/story/tata-steels-open-offer-for-apl-apollo-tubes-to-begin-on-january-15-571926-2026-12-08")]},
  {"slug": "insight-india-deal-activity-november-2026.html", "seo": "India Deal Activity Nov 2026: PE at 2026 High | Esya", "date": "2026-12-14", "date_disp": "14/12/2026",
   "title": "India's deal activity in November 2026: PE money at its 2026 high",
   "desc": "November 2026 saw 65 M&A deals worth US$5.4 bn and 112 PE deals worth US$4.5 bn, the highest monthly PE value of the year. What it means for promoters.",
