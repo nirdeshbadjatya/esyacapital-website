@@ -31,6 +31,11 @@ SELL = [
      "glimpse": "Founder-led, high-growth IT services firm: India delivery, US enterprise clients.",
      "show": [("Revenue band", "US$10 mn+"), ("Deal", "100% stake sale")],
      "locked": ["EBITDA margin", "Growth (CAGR)", "Client mix", "Team size", "Founders"]},
+    {"code": "Project Sterling", "live": True, "sector": "Financial services",
+     "title": "RBI-registered NBFC – 100% stake",
+     "glimpse": "Active, 20+ year old RBI-registered NBFC (private limited) with clean filings and no litigation, as represented.",
+     "show": [("Net owned funds", "₹6 Cr+"), ("Deal", "100% stake sale")],
+     "locked": ["Asking price", "NBFC category", "Location", "Vintage", "Compliance status"]},
 ]
 BUY = [
     {"code": "Mandate B-01", "live": True, "sector": "Capital markets",
